@@ -7,7 +7,7 @@ export const CLINIC_SERVICES = [
     title: 'Bleeding Gums & Periodontal Care',
     icon: Activity,
     badge: 'Specialized Treatment',
-    image: '/assets/services/bleeding_gums.jpg',
+    image: './assets/services/bleeding_gums.jpg',
     desc: 'Expert care for bleeding gums, gingivitis, and periodontitis to restore healthy gum tissue and prevent tooth loss.',
     points: ['Deep scaling & root planing', 'Bleeding gum therapy', 'Gum recession prevention', 'Periodontal health maintenance']
   },
@@ -16,7 +16,7 @@ export const CLINIC_SERVICES = [
     title: 'Orthodontic Treatments (Braces & Aligners)',
     icon: Smile,
     badge: 'Smile Alignment',
-    image: '/assets/services/orthodontics.jpg',
+    image: './assets/services/orthodontics.jpg',
     desc: 'Transform your smile with aesthetic ceramic braces, metal braces, and clear invisible aligners for children and adults.',
     points: ['Metal & Ceramic Braces', 'Clear Invisible Aligners', 'Bite correction & jaw alignment', 'Custom teeth straightening']
   },
@@ -25,7 +25,7 @@ export const CLINIC_SERVICES = [
     title: 'Comprehensive Dental Consultation',
     icon: Stethoscope,
     badge: 'First Visit Friendly',
-    image: '/assets/services/surgery.jpg',
+    image: './assets/services/surgery.jpg',
     desc: 'Thorough oral exams, intra-oral assessments, digital 3D X-rays, and customized treatment plans for all age groups.',
     points: ['Full mouth evaluation', 'Preventive care strategy', 'Painless digital assessment', 'Personalized treatment plan']
   },
@@ -34,7 +34,7 @@ export const CLINIC_SERVICES = [
     title: 'Dental Implants & Restoration',
     icon: Shield,
     badge: 'Permanent Solution',
-    image: '/assets/services/implants.jpg',
+    image: './assets/services/implants.jpg',
     desc: 'State-of-the-art computer-guided 3D tooth replacement that looks, feels, and functions like natural teeth.',
     points: ['Single & multi-tooth implants', 'Full arch restoration', 'Crown & bridge placement', 'Natural aesthetic match']
   },
@@ -43,7 +43,7 @@ export const CLINIC_SERVICES = [
     title: 'Oral & Dental Surgery',
     icon: Sparkles,
     badge: 'Painless Procedures',
-    image: '/assets/services/surgery.jpg',
+    image: './assets/services/surgery.jpg',
     desc: 'Safe, minimally invasive surgical procedures using advanced diagnostic imaging and local anesthesia.',
     points: ['Impacted wisdom tooth extraction', 'Root canal therapy', 'Trauma & emergency surgery', 'Painless local anesthesia']
   },
@@ -52,7 +52,7 @@ export const CLINIC_SERVICES = [
     title: 'Preventive & Cosmetic Dentistry',
     icon: Smile,
     badge: 'Aesthetic Enhancement',
-    image: '/assets/services/cosmetic.jpg',
+    image: './assets/services/cosmetic.jpg',
     desc: 'Brighten and enhance your teeth with digital smile design, professional whitening, veneers, and aesthetic restoration.',
     points: ['Digital smile design', 'Laser teeth whitening', 'Composite tooth bonding', 'Dental polishing & cleaning']
   }

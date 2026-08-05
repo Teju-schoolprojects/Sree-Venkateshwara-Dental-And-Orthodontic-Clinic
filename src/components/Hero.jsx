@@ -94,7 +94,7 @@ export default function Hero({ onBookClick, isOpenNow }) {
             }}
           >
             <video
-              src="/assets/clinic_video.mp4"
+              src="./assets/clinic_video.mp4"
               controls
               autoPlay
               loop
